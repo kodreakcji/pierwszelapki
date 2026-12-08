@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="Pierwsze Łapki">
+  <defs>
+    <g id="p">
+      <path d="M50 46 C 66 46, 80 62, 78 76 C 76 88, 64 88, 50 84 C 36 88, 24 88, 22 76 C 20 62, 34 46, 50 46 Z"/>
+      <ellipse cx="22" cy="42" rx="9" ry="12" transform="rotate(-18 22 42)"/>
+      <ellipse cx="40" cy="22" rx="9" ry="12" transform="rotate(-6 40 22)"/>
+      <ellipse cx="60" cy="22" rx="9" ry="12" transform="rotate(6 60 22)"/>
+      <ellipse cx="78" cy="42" rx="9" ry="12" transform="rotate(18 78 42)"/>
+    </g>
+  </defs>
+  <!-- dwa kroczki -->
+  <use href="#p" fill="#E9A84C" transform="translate(8 52) scale(.48) rotate(-14 50 50)"/>
+  <use href="#p" fill="#D2603F" transform="translate(44 8) scale(.56) rotate(10 50 50)"/>
+  <text x="112" y="76" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="56" fill="#33291F" letter-spacing="-0.5">Pierwsze <tspan fill="#D2603F">Łapki</tspan></text>
+  <text x="114" y="104" font-family="'Atkinson Hyperlegible', Arial, sans-serif" font-size="13.5" fill="#6B5B4E" letter-spacing="1.6">WYCHOWANIE SZCZENIAKA OD PIERWSZEGO DNIA</text>
+</svg>
