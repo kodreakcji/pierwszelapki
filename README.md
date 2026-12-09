@@ -9,7 +9,7 @@ Statyczna strona poradnika „Pierwsze Łapki. Szczeniak w domu: plan na pierwsz
 Płatnego ebooka **nie** trzymamy w tym repozytorium, bo repo jest publiczne.
 
 ## Publikacja
-GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
+Netlify, publikacja z gałęzi `main`, katalog główny repo (bez builda). `404.html` Netlify podaje automatycznie.
 
 ## Sprzedaż
 - link do zakupu (Naffy): stała `KUP` na dole `index.html`
