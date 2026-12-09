@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Łapka">
+  <g fill="#D2603F">
+    <path d="M50 46 C 66 46, 80 62, 78 76 C 76 88, 64 88, 50 84 C 36 88, 24 88, 22 76 C 20 62, 34 46, 50 46 Z"/>
+    <ellipse cx="22" cy="42" rx="9" ry="12" transform="rotate(-18 22 42)"/>
+    <ellipse cx="40" cy="22" rx="9" ry="12" transform="rotate(-6 40 22)"/>
+    <ellipse cx="60" cy="22" rx="9" ry="12" transform="rotate(6 60 22)"/>
+    <ellipse cx="78" cy="42" rx="9" ry="12" transform="rotate(18 78 42)"/>
+  </g>
+</svg>
