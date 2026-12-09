@@ -11,7 +11,9 @@ Płatnego ebooka **nie** trzymamy w tym repozytorium, bo repo jest publiczne.
 ## Publikacja
 GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
 
-## Do uzupełnienia przed sprzedażą
-- link do płatności w sekcji `#kup` w `index.html`
-- cena
+## Sprzedaż
+- link do zakupu (Naffy): stała `KUP` na dole `index.html`
+- cena: 39 zł
+
+## Do uzupełnienia
 - dane administratora w `polityka.html`
